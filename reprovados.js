@@ -5,4 +5,4 @@ const reprovados = alunos.filter((alunos, indice) => {
    return medias[indice] < 7;
 })
 
-console.log(reprovados)
+console.log(reprovados);
